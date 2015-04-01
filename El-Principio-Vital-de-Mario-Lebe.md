@@ -1,0 +1,3 @@
+*El Principio Vital* de Mario Lebe es un famosísimo tratado, que dió pie a la corriente Vitalista, fundamental para cualquiera que decida sumergirse en el mundo de la teoría arcana. Por ello se encuentra en cualquier librería de Teluria que se precie de tal nombre, a excepción por supuesto de las que son propiedad de los mal llamados Supertaúmicos o Campistas donde no se encuentra (recomendamos al lector que no pregunte en ellas por esta obra si no quiere verse en problemas). Por ello cualquiera que este interesado en esta obra puede adquirirla facilmente.
+
+*Catálogo de lo Arcano de Teluria*
