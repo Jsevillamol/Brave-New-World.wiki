@@ -9,7 +9,7 @@ Tradicionalmente, la Universidad imparte las siguientes asignaturas:
 * Biología/Química + Medicina/Alquimia
 * Matemáticas
 * Infusión básica
-* Lignumria
+* [[Lignumria|https://github.com/Jsevillamol/Brave-New-World/wiki/Lignumria]]
 
 Al currículo fue añadida la Sigaldría siguiendo su descubrimiento y posterior desarrollo en la misma Universidad por el profesor T. Bardeen.
 
@@ -39,7 +39,7 @@ Para poder estudiar física y simpatía se requiere pasar una prueba de aptitud 
 
 ###Simpatía
 
-[[###Lignumria|https://github.com/Jsevillamol/Brave-New-World/wiki/Lignumria]]
+###Lignumria
 Aunque muchos la desprecian y la consideran un arte menor, la Lignumria aún se mantiene como una de las especialidades de la magia, y como una de las asignaturas que se imparten en la Universidad. Fue introducida por la orden de los carpinteros a raiz del pacto de las órdenes tras la primera gran guerra mágica.
 
 ##Archimagos
