@@ -4,4 +4,4 @@ Por otro lado aunque la madera nunca muere una vez cortada cada vez esta menos v
 
 Esta es la razón del desprecio generalizado en los ámbitos arcanos hacia el arte de la madera prefiriendose la sigaldria en piedra o metal que aunque es mas modesta es también mucho mas duradera.
 
-Por supuesto no todas las maderas son iguales ni es indiferente con cual se trabaje, y algunas puertas guardianas de roble llevan siglos usándose sin queja alguna, para más información leer [[**El tratado sobre Las diferentes maderas y sus distintos usos, manual immprescindible para todo iniciado en la más noble de las artes** de Arkbeus Holzt|.
+Por supuesto no todas las maderas son iguales ni es indiferente con cual se trabaje, y algunas puertas guardianas de roble llevan siglos usándose sin queja alguna, para más información leer [[**El tratado sobre Las diferentes maderas y sus distintos usos, manual immprescindible para todo iniciado en la más noble de las artes** de Arkbeus Holzt|**Las diferentes maderas y sus distintos usos, manual immprescindible para todo iniciado en la más noble de las artes** de Arkbeus Holzt]].
