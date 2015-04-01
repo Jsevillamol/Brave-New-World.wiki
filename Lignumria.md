@@ -1,0 +1,7 @@
+Lignumria o arte de la madera, es una de las más antiguas formas de la magia. Se basa en el principio de que la madera nunca muere y aprovecha el principio vital de la madera para que transporte y transforme los taumos. De esta forma la Lignumria consigue resultados ciertamente espectaculares que nunca se podrían conseguir trabajando la materia muerta como la piedra o el metal. 
+
+Por otro lado aunque la madera nunca muere una vez cortada cada vez esta menos viva, y los efectos de la Lignumria se van atenuando, es por eso que muchos propietarios de mesas galopantes se quejan después de años del arrastre lastimero de sus muebles que ha sustituido al alegre trote de los primeros días, por eso hay que cambiar cada pocos meses los puentes de Lario y no como dicen otros porque los hagan defectuosos en los talleres para así seguir teniendo trabajo. 
+
+Esta es la razón del desprecio generalizado en los ámbitos arcanos hacia el arte de la madera prefiriendose la sigaldria en piedra o metal que aunque es mas modesta es también mucho mas duradera.
+
+Por supuesto no todas las maderas son iguales ni es indiferente con cual se trabaje, y algunas puertas guardianas de roble llevan siglos usándose sin queja alguna, para más información leer [[**El tratado sobre Las diferentes maderas y sus distintos usos, manual immprescindible para todo iniciado en la más noble de las artes** de Arkbeus Holzt|.
