@@ -51,3 +51,4 @@ Aparte de la labor académica, la Universidad enfatiza la importancia de la labo
 Algunos logros científicos atribuidos a magos de la Universidad:
 * Sigaldría, por T. Bardeen
 * Mecanismos hrónicos, por R. Wallach
+*[[El Principio Vital|https://github.com/Jsevillamol/Brave-New-World/wiki/El-principio-vital]], por M. Lebe
