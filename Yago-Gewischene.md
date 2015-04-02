@@ -6,4 +6,4 @@ Cuando llegó a tercero todos esperaban que se especializase bajo la tutela de u
 
 Las publicaciones de Gewischene continuaron, "¿Heroes o monstruos? Los grises en la cultura popular", "Inicios de los Grises"... Pero su apogeo llegaría con la publicación de su gran obra, "La Ley Gris". Por supuesto como insiste el mismo autor todos sus escritos no estan fuertemente fundamentados pero el esta seguro de que como mínimo van en la dirección correcta.
 
-De todos modos hace ya mas de dos años que nadie ve Gewischene desde que se fue a investigar el rumor de una reciente ejecución Gris en Tabano.  
+De todos modos hace ya mas de dos años que nadie ve a Gewischene desde que se fue a investigar el rumor de una reciente ejecución Gris en Tabano.  
