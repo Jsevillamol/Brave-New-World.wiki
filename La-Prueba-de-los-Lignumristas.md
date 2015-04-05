@@ -1,9 +1,0 @@
-Hace ya siglos desde que se inició esta tradicional prueba que convierte a los aprendices en lignumristas de hecho.
-
-Cada carpintero puede recomendar a un aprendiz por año, pero debe andarse con cuidado pues si por dos años consecutivos los aprendices que ha recomendado para la Prueba fallasen no podría volver a recomendar a ninguno, y por otro lado solo puede permitirse tres fallos.
-
-Ahora supongamos que nuestro aprendiz se ha ganado la confianza de su carpintero y este le recomienda para la prueba enviando la tradicional tabla al maestro carpintero de su madera, por ejemplo el haya. Nuestro joven aprendiz pasará todo el otoño preparándose y estresándose hasta que al final del invierno parta hacia la Universidad. Allí el primer día de primavera se concentraba en una gran explanada junto a varias decenas de otros nerviosos aspirantes. Entonces se les mandará entrar en el Gran Salón, allí sentados en una larguísima mesa en forma de O estarán los maestros carpinteros de cada una de las maderas, y los aspirantes se colocarán en una especie de rueda cada uno en frente de cada maestro (puede que el número de aspirantes obligue a que haya varios turnos). La prueba consistirá en que el maestro carpintero le pedirá al aspirante en cuestión que realice ante él una obra "sencilla" de su madera, cuando el alumno la realice pasará al maestro carpintero de su derecha y así hasta completar la rueda. Pero cuando llegue al maestro carpintero de su [[Toc|https://github.com/Jsevillamol/Brave-New-World/wiki/Toc]] se separán de la rueda y este le pedirá que realice una obra de Lignumria "complicada".
-
- Una vez que nuestro aprendiz haya completado la rueda sin que ningún maestro le halla expulsado, se convertirá en un Carpintero.
-
-Como es lógico pocos logran completar la rueda, sobre todo debido a algunos maestros carpinteros que desconocen los límites del concepto "sencillo".  
