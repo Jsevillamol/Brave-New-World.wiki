@@ -18,11 +18,12 @@ Las ideas recogidas en la paleta son generalmente tópicos abstractos de la lite
 ###[La línea temporal](https://github.com/Jsevillamol/Brave-New-World/blob/master/Brave%20New%20World.md)
 Un eje cronológico que recoje lo sucedido en BNW. Recoje Eras y Eventos. Una Era es el equivalente a una era histórica, y en cada una se introduce un nuevo sistema de magia, como indica la [paleta](https://github.com/Jsevillamol/Brave-New-World/blob/master/Paleta.md).
 
-###Carpeta de personajes, organizaciones y zonas
-Recoje todo aquello que da vida a BNW. Todo deben seguir la guía de estilo propuesta (coming soon).
+###Carpeta de eventos
+Historias cortas describiendo los Eventos. Todo evento que esté aquí tendrá una entrada en la línea temporal.
+Os animo a experimentar con el formato. Puedes presentar un Evento como una historia corta de ficción, como un informe histórico o como un artículo de periódico. ¡Las posibilidades son infinitas!
 
-###Carpeta de eventos (coming soon)
-Historias cortas describiendo los Eventos.
+###Carpeta de personajes, organizaciones y zonas
+Recoje todo aquello que da vida a BNW. Se puede modelar usando [el estilo FATE](https://github.com/Jsevillamol/Brave-New-World/blob/master/Campa-as/Crear%20tu%20propio%20personaje.md), pero no es necesario *per se*.
 
 ###Carpeta de campañas
 Donde cada grupo puede subir el resumen de sus sesiones y las hojas de los PC. Es una colección efectiva de personajes y eventos, pero con un estatus especial.
@@ -57,8 +58,3 @@ Ejemplo (coming soon).
 
 ##La wiki
 Tras la reforma, la wiki va a dedicarse a guías de estilo en vez de a contenido. Según va creciendo el proyecto, más claro queda que la wiki debería ser mínima para poder navegar con agilidad por ella.
-Va a contener:
-* Estas normas
-* Guía de creación de personajes, organizaciones y zonas (coming soon)
-* Guía de creación de sistemas mágicos (coming soon)
-* Guía de creación de campañas (aún no es seguro)
